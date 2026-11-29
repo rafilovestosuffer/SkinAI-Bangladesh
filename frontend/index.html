@@ -165,6 +165,102 @@
         </div>
       </div>
 
+      <!-- Banglalink & AppLink SMS Integration Section -->
+      <div id="banglalink-sms" class="landing-section">
+        <div class="bento-head">
+          <div class="bento-eyebrow bl-eyebrow" data-i18n="bl_eyebrow">NO INTERNET? WORKS VIA SMS</div>
+          <h2 class="bento-title" data-i18n="bl_sec_title">Banglalink &amp; AppLink SMS Screening</h2>
+          <p class="bento-sub" data-i18n="bl_sec_sub">Reach rural communities on any basic feature phone or offline SIM — instant bilingual AI skin guidance via Shortcode 21213.</p>
+        </div>
+
+        <div class="bl-showcase-grid">
+          <!-- Left: Exact In-App Banglalink AppLink SMS Card (matches home_screen.dart) -->
+          <div class="bl-app-card">
+            <div class="bl-card-top">
+              <img src="/assets/banglalink-logo.png" alt="Banglalink" class="bl-logo-img" />
+              <div class="bl-powered-pill">
+                <span>Powered by</span>
+                <img src="/assets/applink-logo.png" alt="AppLink" class="applink-logo-img" />
+              </div>
+            </div>
+
+            <h3 class="bl-card-h3" data-i18n="bl_card_h3">Banglalink SMS · 21213</h3>
+            <p class="bl-card-sub" data-i18n="bl_card_sub">Get skin advice via SMS · ৳1/day · App ID: APP_019235</p>
+
+            <div class="bl-steps-frosted">
+              <div class="bl-steps-icon">
+                <span class="material-symbols-outlined">forum</span>
+              </div>
+              <ol class="bl-steps-list">
+                <li data-i18n="bl_step1"><strong>1. Activate:</strong> Send <code>START skinai</code> → <strong>21213</strong></li>
+                <li data-i18n="bl_step2"><strong>2. Confirm:</strong> Reply <code>A</code> → <strong>21213</strong></li>
+                <li data-i18n="bl_step3"><strong>3. Ask AI:</strong> Send <code>skinai &lt;question&gt;</code> → <strong>21213</strong></li>
+              </ol>
+            </div>
+
+            <div class="bl-btn-row">
+              <a href="sms:21213?body=START%20skinai" class="bl-btn bl-btn-outline">
+                <span class="material-symbols-outlined">bolt</span>
+                <span data-i18n="bl_btn_activate">1. Activate</span>
+              </a>
+              <a href="sms:21213?body=skinai%20" class="bl-btn bl-btn-solid">
+                <span class="material-symbols-outlined">send</span>
+                <span data-i18n="bl_btn_ask">2. Ask Question</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Interactive SMS Command Copy & Telecom Architecture Card -->
+          <div class="sk-card bl-info-card">
+            <div class="bl-info-head">
+              <div>
+                <span class="bl-tag-badge"><span class="material-symbols-outlined ic-sm">cell_tower</span> <span data-i18n="bl_live_badge">LIVE TELECOM INTEGRATION</span></span>
+                <h3 class="bl-info-title" data-i18n="bl_info_title">Instant Skin Triage on Any Banglalink SIM</h3>
+              </div>
+            </div>
+            <p class="muted small" data-i18n="bl_info_desc">
+              Powered by Banglalink AppLink (<code>APP_019235</code>), patients without smartphones or mobile data can text symptoms in Bangla or English to <strong>21213</strong> and receive clinically grounded guidance within seconds.
+            </p>
+
+            <div class="sms-cmd-list">
+              <div class="sms-cmd-row">
+                <div class="sms-cmd-meta">
+                  <span class="sms-step-tag" data-i18n="bl_cmd1_label">STEP 1 · SUBSCRIBE (৳1/DAY)</span>
+                  <code>START skinai</code>
+                </div>
+                <div class="sms-cmd-right">
+                  <span class="sms-to-pill">→ 21213</span>
+                  <button type="button" class="btn-copy-sms" data-copy="START skinai" title="Copy SMS text">
+                    <span class="material-symbols-outlined ic-sm">content_copy</span>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="sms-cmd-row">
+                <div class="sms-cmd-meta">
+                  <span class="sms-step-tag" data-i18n="bl_cmd2_label">STEP 2 · ASK IN ENGLISH OR BANGLA</span>
+                  <code>skinai itchy circular red ring on arm</code>
+                </div>
+                <div class="sms-cmd-right">
+                  <span class="sms-to-pill">→ 21213</span>
+                  <button type="button" class="btn-copy-sms" data-copy="skinai itchy circular red ring on arm" title="Copy SMS text">
+                    <span class="material-symbols-outlined ic-sm">content_copy</span>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="bl-feature-pills">
+              <span><span class="material-symbols-outlined ic-sm">phone_android</span> <span data-i18n="bl_fp1">Works on 2G Feature Phones</span></span>
+              <span><span class="material-symbols-outlined ic-sm">translate</span> <span data-i18n="bl_fp2">Bangla &amp; English SMS</span></span>
+              <span><span class="material-symbols-outlined ic-sm">payments</span> <span data-i18n="bl_fp3">Only ৳1 / day</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- How it works (full width) -->
       <div id="how-it-works" class="landing-section">
         <div class="split-card">
@@ -239,6 +335,105 @@
         </div>
       </div>
 
+      <!-- Mobile App Promo Banner & UI Screens Showcase -->
+      <div id="mobile-app" class="landing-section">
+        <!-- App Promo Banner -->
+        <div class="mobile-promo-banner">
+          <div class="mpb-left">
+            <span class="hero-pill">
+              <span class="material-symbols-outlined ic-sm">smartphone</span>
+              <span data-i18n="app_pill">Official Mobile App · Android &amp; Offline AI</span>
+            </span>
+            <h2 class="mpb-title" data-i18n="app_title">We also have a Mobile App for a faster, more user-friendly experience</h2>
+            <p class="mpb-desc" data-i18n="app_desc">
+              Designed for patients and frontline health workers across Bangladesh — capture skin photos with guided framing, speak symptoms in Bangla, run offline AI packs without internet, and trigger 21213 SMS in one tap.
+            </p>
+            <div class="mpb-actions">
+              <a href="https://drive.google.com/drive/folders/12Uj6yC2TiutohgraEUkT2phbhUGSyBHb" target="_blank" rel="noopener" class="btn-teal inline-ic">
+                <span class="material-symbols-outlined ic-sm">download</span>
+                <span data-i18n="app_cta_apk">Download Android APK</span>
+              </a>
+              <a href="https://github.com/smasim825/skinAi-Bangladesh-app" target="_blank" rel="noopener" class="btn-white inline-ic">
+                <span class="material-symbols-outlined ic-sm">open_in_new</span>
+                <span data-i18n="app_cta_repo">View Mobile App Repo</span>
+              </a>
+            </div>
+            <div class="mpb-trust-row">
+              <span><span class="material-symbols-outlined ic-sm">cloud_off</span> <span data-i18n="app_tr1">Offline AI Model Pack</span></span>
+              <span><span class="material-symbols-outlined ic-sm">mic</span> <span data-i18n="app_tr2">Native Bangla Voice</span></span>
+              <span><span class="material-symbols-outlined ic-sm">sms</span> <span data-i18n="app_tr3">1-Tap Banglalink SMS</span></span>
+            </div>
+          </div>
+          <div class="mpb-right">
+            <img src="/assets/mobile/app-banner.jpg" alt="SkinAI Bangladesh Web and Mobile App Banner" class="mpb-banner-img" loading="lazy" />
+          </div>
+        </div>
+
+        <!-- Mobile UI Screens Gallery -->
+        <div class="mobile-screens-wrap">
+          <div class="ms-head">
+            <div>
+              <div class="bento-eyebrow" data-i18n="ms_eyebrow">MOBILE UI SHOWCASE</div>
+              <h3 class="ms-title" data-i18n="ms_title">Explore the SkinAI Bangladesh Mobile App</h3>
+            </div>
+            <a href="https://github.com/smasim825/skinAi-Bangladesh-app/releases/download/v1.0.2/app-release.apk" target="_blank" rel="noopener" class="ms-direct-link">
+              <span class="material-symbols-outlined ic-sm">install_mobile</span>
+              <span data-i18n="ms_direct_apk">Direct APK v1.0.2 →</span>
+            </a>
+          </div>
+
+          <div class="mobile-screens-grid">
+            <div class="phone-shot-card">
+              <div class="phone-frame">
+                <img src="/assets/mobile/screen-home.jpg" alt="SkinAI Mobile Home Dashboard" loading="lazy" />
+              </div>
+              <strong data-i18n="ms_s1_t">Home Dashboard</strong>
+              <span data-i18n="ms_s1_s">Bilingual hub &amp; quick triage</span>
+            </div>
+
+            <div class="phone-shot-card">
+              <div class="phone-frame">
+                <img src="/assets/mobile/screen-sms.jpg" alt="In-App Banglalink 21213 SMS Card" loading="lazy" />
+              </div>
+              <strong data-i18n="ms_s2_t">Banglalink 21213 SMS</strong>
+              <span data-i18n="ms_s2_s">1-tap AppLink SMS card</span>
+            </div>
+
+            <div class="phone-shot-card">
+              <div class="phone-frame">
+                <img src="/assets/mobile/screen-voice.jpg" alt="Mobile Voice Symptom Intake" loading="lazy" />
+              </div>
+              <strong data-i18n="ms_s3_t">Voice Symptom Intake</strong>
+              <span data-i18n="ms_s3_s">Speak in Bangla or English</span>
+            </div>
+
+            <div class="phone-shot-card">
+              <div class="phone-frame">
+                <img src="/assets/mobile/screen-photo.jpg" alt="Guided Camera Skin Photo Capture" loading="lazy" />
+              </div>
+              <strong data-i18n="ms_s4_t">Guided Skin Capture</strong>
+              <span data-i18n="ms_s4_s">Camera &amp; privacy controls</span>
+            </div>
+
+            <div class="phone-shot-card">
+              <div class="phone-frame">
+                <img src="/assets/mobile/screen-ask.jpg" alt="Ask AI Bangla Dermatology Assistant" loading="lazy" />
+              </div>
+              <strong data-i18n="ms_s5_t">Ask AI (বাংলা / EN)</strong>
+              <span data-i18n="ms_s5_s">Instant RAG skin answers</span>
+            </div>
+
+            <div class="phone-shot-card">
+              <div class="phone-frame">
+                <img src="/assets/mobile/screen-map.jpg" alt="Bangladesh Division Disease Map" loading="lazy" />
+              </div>
+              <strong data-i18n="ms_s6_t">Bangladesh Map</strong>
+              <span data-i18n="ms_s6_s">Division-wise burden view</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- Landing Footer with Trusted by communities -->
       <footer class="landing-footer">
         <div class="lf-grid">
@@ -262,8 +457,8 @@
             <h4>Quick Links</h4>
             <button type="button" data-tab="diagnosis">Start Screening</button>
             <button type="button" data-tab="ask">Ask AI Assistant</button>
-            <button type="button" data-tab="insights">Skin Guide &amp; Map</button>
-            <button type="button" data-tab="doctime">Find Hospitals</button>
+            <button type="button" data-scroll="banglalink-sms">Banglalink 21213 SMS</button>
+            <a href="https://drive.google.com/drive/folders/12Uj6yC2TiutohgraEUkT2phbhUGSyBHb" target="_blank" rel="noopener">Download Android App</a>
           </div>
         </div>
       </footer>

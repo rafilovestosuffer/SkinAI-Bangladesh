@@ -192,6 +192,47 @@ const I18N = {
     browse_btn: "Browse files",
     wait_title: "Waiting for a skin photo",
     wait_sub: "Upload a clear photo of the affected skin",
+    bl_eyebrow: "NO INTERNET? WORKS VIA SMS",
+    bl_sec_title: "Banglalink & AppLink SMS Screening",
+    bl_sec_sub: "Reach rural communities on any basic feature phone or offline SIM — instant bilingual AI skin guidance via Shortcode 21213.",
+    bl_card_h3: "Banglalink SMS · 21213",
+    bl_card_sub: "Get skin advice via SMS · ৳1/day · App ID: APP_019235",
+    bl_step1: '<strong>1. Activate:</strong> Send <code>START skinai</code> → <strong>21213</strong>',
+    bl_step2: '<strong>2. Confirm:</strong> Reply <code>A</code> → <strong>21213</strong>',
+    bl_step3: '<strong>3. Ask AI:</strong> Send <code>skinai &lt;question&gt;</code> → <strong>21213</strong>',
+    bl_btn_activate: "1. Activate",
+    bl_btn_ask: "2. Ask Question",
+    bl_live_badge: "LIVE TELECOM INTEGRATION",
+    bl_info_title: "Instant Skin Triage on Any Banglalink SIM",
+    bl_info_desc: 'Powered by Banglalink AppLink (<code>APP_019235</code>), patients without smartphones or mobile data can text symptoms in Bangla or English to <strong>21213</strong> and receive clinically grounded guidance within seconds.',
+    bl_cmd1_label: "STEP 1 · SUBSCRIBE (৳1/DAY)",
+    bl_cmd2_label: "STEP 2 · ASK IN ENGLISH OR BANGLA",
+    bl_fp1: "Works on 2G Feature Phones",
+    bl_fp2: "Bangla & English SMS",
+    bl_fp3: "Only ৳1 / day",
+    app_pill: "Official Mobile App · Android & Offline AI",
+    app_title: "We also have a Mobile App for a faster, more user-friendly experience",
+    app_desc: "Designed for patients and frontline health workers across Bangladesh — capture skin photos with guided framing, speak symptoms in Bangla, run offline AI packs without internet, and trigger 21213 SMS in one tap.",
+    app_cta_apk: "Download Android APK",
+    app_cta_repo: "View Mobile App Repo",
+    app_tr1: "Offline AI Model Pack",
+    app_tr2: "Native Bangla Voice",
+    app_tr3: "1-Tap Banglalink SMS",
+    ms_eyebrow: "MOBILE UI SHOWCASE",
+    ms_title: "Explore the SkinAI Bangladesh Mobile App",
+    ms_direct_apk: "Direct APK v1.0.2 →",
+    ms_s1_t: "Home Dashboard",
+    ms_s1_s: "Bilingual hub & quick triage",
+    ms_s2_t: "Banglalink 21213 SMS",
+    ms_s2_s: "1-tap AppLink SMS card",
+    ms_s3_t: "Voice Symptom Intake",
+    ms_s3_s: "Speak in Bangla or English",
+    ms_s4_t: "Guided Skin Capture",
+    ms_s4_s: "Camera & privacy controls",
+    ms_s5_t: "Ask AI (বাংলা / EN)",
+    ms_s5_s: "Instant RAG skin answers",
+    ms_s6_t: "Bangladesh Map",
+    ms_s6_s: "Division-wise burden view",
   },
   bn: {
     nav_home: "হোম",
@@ -222,6 +263,47 @@ const I18N = {
     browse_btn: "ফাইল বাছুন",
     wait_title: "ত্বকের ছবির জন্য অপেক্ষা করছে",
     wait_sub: "আক্রান্ত ত্বকের একটি স্পষ্ট ছবি আপলোড করুন",
+    bl_eyebrow: "ইন্টারনেট নেই? এসএমএসে সেবা নিন",
+    bl_sec_title: "বাংলালিংক ও অ্যাপলিংক এসএমএস স্ক্রিনিং",
+    bl_sec_sub: "যেকোনো সাধারণ বাটন ফোন বা অফলাইন সিম থেকে ২১২১৩ নম্বরে এসএমএস পাঠিয়ে তাৎক্ষণিক বাংলা ও ইংরেজি ত্বকের পরামর্শ নিন।",
+    bl_card_h3: "বাংলালিংক এসএমএস · ২১২১৩",
+    bl_card_sub: "এসএমএসে ত্বকের পরামর্শ নিন · ৳১/দিন · App ID: APP_019235",
+    bl_step1: '<strong>১. চালু করুন:</strong> <code>START skinai</code> পাঠান → <strong>২১২১৩</strong>',
+    bl_step2: '<strong>২. নিশ্চিত করুন:</strong> <code>A</code> লিখে রিপ্লাই দিন → <strong>২১২১৩</strong>',
+    bl_step3: '<strong>৩. প্রশ্ন করুন:</strong> <code>skinai &lt;প্রশ্ন&gt;</code> পাঠান → <strong>২১২১৩</strong>',
+    bl_btn_activate: "১. চালু করুন",
+    bl_btn_ask: "২. প্রশ্ন করুন",
+    bl_live_badge: "লাইভ টেলিকম ইন্টিগ্রেশন",
+    bl_info_title: "যেকোনো বাংলালিংক সিমে তাৎক্ষণিক ত্বকের পরামর্শ",
+    bl_info_desc: 'বাংলালিংক অ্যাপলিংক (<code>APP_019235</code>)-এর মাধ্যমে স্মার্টফোন বা ইন্টারনেট ছাড়াই বাংলা বা ইংরেজিতে <strong>২১২১৩</strong> নম্বরে লক্ষণ লিখে পাঠালে কয়েক সেকেন্ডেই পরামর্শ পাওয়া যায়।',
+    bl_cmd1_label: "ধাপ ১ · সাবস্ক্রাইব (৳১/দিন)",
+    bl_cmd2_label: "ধাপ ২ · বাংলা বা ইংরেজিতে প্রশ্ন করুন",
+    bl_fp1: "২জি বাটন ফোনে চলে",
+    bl_fp2: "বাংলা ও ইংরেজি এসএমএস",
+    bl_fp3: "মাত্র ৳১ / দিন",
+    app_pill: "অফিশিয়াল মোবাইল অ্যাপ · অ্যান্ড্রয়েড ও অফলাইন এআই",
+    app_title: "আরও সহজ ও দ্রুত ব্যবহারের জন্য আমাদের মোবাইল অ্যাপ ডাউনলোড করুন",
+    app_desc: "বাংলাদেশের রোগী ও স্বাস্থ্যকর্মীদের জন্য তৈরি — গাইডেড ক্যামেরায় ত্বকের ছবি তুলুন, বাংলায় ভয়েসে লক্ষণ বলুন, ইন্টারনেট ছাড়া অফলাইন এআই চালান এবং এক ট্যাপে ২১২১৩ এসএমএস পাঠান।",
+    app_cta_apk: "অ্যান্ড্রয়েড APK ডাউনলোড",
+    app_cta_repo: "মোবাইল অ্যাপ রিপোজিটরি",
+    app_tr1: "অফলাইন এআই মডেল প্যাক",
+    app_tr2: "বাংলা ভয়েস ইনপুট",
+    app_tr3: "১-ট্যাপ বাংলালিংক এসএমএস",
+    ms_eyebrow: "মোবাইল অ্যাপ স্ক্রিনসমূহ",
+    ms_title: "SkinAI Bangladesh মোবাইল অ্যাপের ভেতরের দৃশ্য",
+    ms_direct_apk: "সরাসরি APK v1.0.2 →",
+    ms_s1_t: "হোম ড্যাশবোর্ড",
+    ms_s1_s: "দ্বিভাষিক হাব ও দ্রুত ট্রায়াজ",
+    ms_s2_t: "বাংলালিংক ২১২১৩ এসএমএস",
+    ms_s2_s: "১-ট্যাপ অ্যাপলিংক এসএমএস কার্ড",
+    ms_s3_t: "ভয়েস ইনপুট",
+    ms_s3_s: "বাংলা বা ইংরেজিতে লক্ষণ বলুন",
+    ms_s4_t: "গাইডেড ছবি তোলা",
+    ms_s4_s: "ক্যামেরা ও গোপনীয়তা নিয়ন্ত্রণ",
+    ms_s5_t: "এআই পরামর্শ (বাংলা / EN)",
+    ms_s5_s: "তাৎক্ষণিক ত্বকের প্রশ্নোত্তর",
+    ms_s6_t: "বাংলাদেশ ম্যাপ",
+    ms_s6_s: "বিভাগভিত্তিক রোগের হার",
   },
 };
 let currentLang = "en";
@@ -932,6 +1014,26 @@ function initShadcnSelects() {
     document.querySelectorAll(".shadcn-select.open").forEach((s) => s.classList.remove("open"));
   });
 }
+
+document.querySelectorAll(".btn-copy-sms").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const txt = btn.dataset.copy || "";
+    try {
+      await navigator.clipboard.writeText(txt);
+      const label = btn.querySelector("span:last-child");
+      const icon = btn.querySelector(".material-symbols-outlined");
+      if (label && icon) {
+        const prev = label.textContent;
+        icon.textContent = "check";
+        label.textContent = "Copied";
+        setTimeout(() => {
+          icon.textContent = "content_copy";
+          label.textContent = prev;
+        }, 1600);
+      }
+    } catch (_) {}
+  });
+});
 
 initShadcnSelects();
 renderDoctors();
